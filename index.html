@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>My Portfolio</title>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Portfolio</div>
+        <nav class="nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+         
+        </nav>
+    </header>
+    <main>
+        <div id="home">
+           <section class="hero">
+                <div class="hero-content">
+                    <h1>Hi, I'm Nirupama Majhi</h1>
+                    <p>Java Full Stack Developer | Passionate about building interactive web apps</p>
+                    <div class="hero-buttons">
+                        <button onclick="scrollToProjects()">View My Work</button>
+                        <button onclick="scrollToContact()">Contact Me</button>
+                    </div>
+                    <div class="hero-tech">
+                        <p>Technologies: Java, Spring Boot, React, SQL, HTML, CSS, JavaScript,NodeJs</p>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="profile.png" alt="Nirupama Majhi Profile Picture">
+                </div>
+            </section>
+        </div>
+
+        <div id="about">
+           <section class="about" id="about">
+                <h2>About Me</h2>
+                <div class="about-container">
+                    <div class="about-text">
+                        <p>
+                            Hello! I'm Nirupama, a passionate Java Full Stack Developer.
+                            I love building responsive and user-friendly web applications.
+                            Currently learning and improving my skills in React, Java, and DSA.
+                        </p>
+                        <button>Download Resume</button>
+                    </div>
+                    <div class="about-image">
+                        <img src="profile1.png" alt="About Me Image">
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <section class="projects" id="projects">
+            <h2>My Projects</h2>
+
+            <div class="project-container">
+
+               <div class="project-card project2">
+                    <img src="ss.png" alt="Project 2">
+
+                    <div class="project-overlay">
+                        <h3>Fashion Website</h3>
+
+                        <p class="default-text">Click to explore</p>
+                        <p class="hover-text">Responsive UI | HTML CSS JS 👗</p>
+
+                        <button onclick="window.open('https://trendiva-website.netlify.app/')">View Project</button>
+                    </div>
+                </div>
+
+                <div class="project-card project2">
+                    <img src="ss2.png" alt="Project 2">
+
+                    <div class="project-overlay">
+                        <h3>NewsHUB</h3>
+
+                        <p class="default-text">Click to explore</p>
+                        <p class="hover-text">Responsive UI | HTML CSS JS NodeJS </p>
+
+                        <button onclick="window.open('https://newshub-live-news.netlify.app/')">View Project</button>
+                    </div>
+                </div>
+
+                <div class="project-card coming-soon">
+                    <div class="coming-content">
+                        <h3>More Projects Coming 🚀</h3>
+                        <p>I'm currently working on exciting new projects.</p>
+                        <span>Stay tuned...</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="skills" id="skills">
+                <h2>My Skills</h2>
+
+                <div class="skills-container">
+
+                    <div class="skill">
+                        <i class="fab fa-html5"></i>
+                        <h3>HTML</h3>
+                        <div class="progress">
+                            <div class="progress-bar html"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <i class="fab fa-css3-alt"></i>
+                        <h3>CSS</h3>
+                        <div class="progress">
+                            <div class="progress-bar css"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <i class="fab fa-js"></i>
+                        <h3>JavaScript</h3>
+                        <div class="progress">
+                            <div class="progress-bar js"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <i class="fab fa-java"></i>
+                        <h3>Java</h3>
+                        <div class="progress">
+                            <div class="progress-bar java"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <i class="fa-brands fa-node-js"></i>
+                        <h3>Node Js</h3>
+                        <div class="progress">
+                            <div class="progress-bar nodejs"></div>
+                        </div>
+                    </div>
+
+                </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <h2>Contact Me</h2>
+
+            <div class="contact-container">
+                
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <p><i class="fas fa-envelope"></i> nirupamamajhi549@gmail.com</p>
+                    <p><i class="fab fa-linkedin"></i> linkedin.com/in/nirupama-majhi</p>
+                    <p><i class="fab fa-github"></i> github.com/nirupama-07</p>
+                </div>
+
+                <!-- Contact Form
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5"></textarea>
+                    <button type="submit">Send Message</button>
+                </form> -->
+
+            </div>
+        </section>
+
+        
+        
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
